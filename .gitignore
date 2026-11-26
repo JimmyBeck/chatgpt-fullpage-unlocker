@@ -1,0 +1,67 @@
+# ==========================================
+# 1. 密钥、凭据与敏感环境变量（绝对禁止入库）
+# ==========================================
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.cert
+*.crt
+*token*
+*secret*
+*credential*
+*auth*
+id_rsa*
+id_ed25519*
+
+# ==========================================
+# 2. 账号、密码、个人与运行时数据
+# ==========================================
+*password*
+*account*
+*.db
+*.sqlite
+*.sqlite3
+data/
+logs/
+run/
+cache/
+tmp/
+temp/
+*.log
+
+# ==========================================
+# 3. Agent 运行上下文与本机会话记录
+# ==========================================
+.agents/
+.gemini/
+.antigravity/
+.workbuddy/
+
+# ==========================================
+# 4. 操作系统与编辑器元数据
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ==========================================
+# 5. 依赖与测试构建产物
+# ==========================================
+node_modules/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+coverage/
+test-results/
